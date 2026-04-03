@@ -1,0 +1,3 @@
+module.exports=[50361,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(63985);a.n(d("[project]/Users/Juma/source/podsite/node_modules/next/dist/client/components/builtin/global-error.js <module evaluation>"))},66099,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(63985);a.n(d("[project]/Users/Juma/source/podsite/node_modules/next/dist/client/components/builtin/global-error.js"))},94691,a=>{"use strict";a.i(50361);var b=a.i(66099);a.n(b)},78172,a=>{a.n(a.i(94691))}];
+
+//# sourceMappingURL=0o44_next_dist_client_components_builtin_global-error_0mesrql.js.map

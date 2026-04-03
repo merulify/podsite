@@ -1,50 +1,32 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+# Podsite Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Static-First Delivery
+The application must deploy as a static web app composed of HTML, CSS, JavaScript, and static assets. Features that require a dedicated backend are out of scope unless they can be replaced with build-time generation or optional public API calls that fail gracefully.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Clear Content and Navigation
+Every page must have a clear purpose, stable navigation, and meaningful document metadata such as page titles. Broken links, orphaned pages, and unclear calls to action are defects.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Accessible by Default
+Markup must use semantic HTML where possible and remain usable with keyboard navigation. Images require alternative text when informative, form controls require labels, and visual choices must preserve readable contrast.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Fast, Lightweight Pages
+Pages should remain small and responsive on typical mobile and desktop connections. JavaScript, fonts, images, and third-party embeds must be kept to the minimum necessary for the feature.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Simple, Maintainable Structure
+Prefer straightforward implementation over heavy abstraction. Folder structure, asset names, and build steps must stay predictable enough that a contributor can understand and update the site without reverse engineering.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Technical Constraints
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+The site must be deployable on static hosting without server-side runtime requirements. Client-side code must not contain secrets. Third-party scripts and external assets must be minimized and used only when they have a clear purpose. The UI must support current desktop and mobile browsers in a responsive layout.
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+## Delivery Workflow
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+Each change must verify the pages it affects in a browser, including responsive behavior and the absence of obvious console errors. Reviews must check static-hosting compatibility, accessibility basics, broken links, and unnecessary asset or dependency growth. Documentation should be updated when a change adds a new build step, deployment assumption, or reusable site pattern.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution overrides conflicting local practices for this repository. Any amendment must update this file in the same change that introduces the new rule. Reviewers are responsible for enforcing compliance during planning, implementation, and review. Versioning follows semantic versioning for governance changes: MAJOR for removed or redefined principles, MINOR for new principles or sections, and PATCH for clarifications.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2026-04-03 | **Last Amended**: 2026-04-03

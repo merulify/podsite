@@ -1,0 +1,11 @@
+node_modules
+# --- Spec Kit / Agent state (NEVER COMMIT) ---
+.github/agents/
+.github/spec-kit/
+.github/**/*.db
+.github/**/*.sqlite
+.github/**/*.json
+.github/**/*.token
+.github/**/*.key
+.github/**/*.pem
+.github/**/cache/
